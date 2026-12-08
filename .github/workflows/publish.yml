@@ -21,7 +21,7 @@ jobs:
 
       - name: Check that the release tag matches package.json
         run: |
-          TAG="${GITHUB_REF_NAME#v}"
+          TAG="${GITHUB_REF_NAME#[vV]}"
           VERSION="$(node -p "require('./package.json').version")"
           if [ "$TAG" != "$VERSION" ]; then
             echo "::error::Release tag $GITHUB_REF_NAME does not match package.json version $VERSION"
