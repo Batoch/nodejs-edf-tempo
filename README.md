@@ -14,7 +14,7 @@ Get the **EDF Tempo** day color (🔵 blue, ⚪ white, 🔴 red) for today, tomo
 Requires **Node.js 18 or later**.
 
 ```bash
-npm install github:Batoch/nodejs-edf-tempo
+npm install edf-tempo
 ```
 
 ## Quick start
